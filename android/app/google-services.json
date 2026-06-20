@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "506931331310",
+    "project_id": "visionflow-2e6aa",
+    "storage_bucket": "visionflow-2e6aa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:506931331310:android:a744d672247e05a1ff73ff",
+        "android_client_info": {
+          "package_name": "com.hannan.visionflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBc6gdPwu6l25P1jrX8xuxxEuypoT9qXUg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
