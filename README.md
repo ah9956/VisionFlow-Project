@@ -11,7 +11,7 @@ VisionFlow is an intelligent student productivity application that seamlessly bl
 
 ### 🎮 Gamification & Teamwork
 * **XP & Streak System:** A gamified progression system that rewards on-time completions with Experience Points (XP). Missed deadlines automatically reset the user's streak.
-* **Accountability Agent:** An automated email dispatch system that sends persistent, targeted reminders to teammates until their specific group tasks are marked as complete.
+* **Accountability Agent:** An email dispatch system that sends reminders to teammates for their specific group task.
 * **Schedule Critic (Roast Mode):** Delivers humorous, "tough-love" AI feedback analyzing your upcoming schedule to motivate better time management.
 
 ## 📸 App Gallery
